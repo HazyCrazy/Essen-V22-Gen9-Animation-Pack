@@ -44,3 +44,8 @@ Clara's Move Animations List
 40 Vital Throw				(Attack Move, Fighting Type)
 41 Life Dew					(Status Move, Water Type)
 42 Ice Shard				(Attack Move, Ice Type)
+43 Dream Eater				(Attack Move, Psychic Type)
+44 Bubble Beam				(Attack Move, Water Type)
+45 Grass Whistle			(Status Move, Grass Type)
+46 Outrage					(Attack Move, Dragon Type)
+47 Dragon Breath			(Attack Move, Dragon Type)

@@ -68,7 +68,6 @@ Clangorous Soulblaze
 Core Enforcer
 Devastating Drake
 Draco Meteor
-Dragon Breath
 Dragon Cheer
 Dragon Claw
 Dragon Dance
@@ -84,7 +83,6 @@ Glaive Rush
 Max Wyrmwind
 Nihil Light
 Order Up
-Outrage
 Roar of Time
 Scale Shot
 Spacial Rend
@@ -330,7 +328,6 @@ Forest's Curse
 Frenzy Plant
 Grass Knot
 Grass Pledge
-Grass Whistle
 Grassy Glide
 Grassy Terrain
 Grav Apple
@@ -615,7 +612,6 @@ Ally Switch
 Amnesia
 Barrier
 Cosmic Power
-Dream Eater
 Eerie Spell
 Esper Wing
 Expanding Force
@@ -746,7 +742,6 @@ Aqua Cutter
 Aqua Step
 Bouncy Bubble
 Brine
-Bubble Beam
 Chilling Water
 Clamp
 Dive
