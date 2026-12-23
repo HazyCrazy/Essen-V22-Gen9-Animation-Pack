@@ -4,7 +4,6 @@ Attack Order
 Defend Order 
 Heal Order 
 Infestation
-Lunge
 Max Flutterfly
 Pollen Puff
 Powder

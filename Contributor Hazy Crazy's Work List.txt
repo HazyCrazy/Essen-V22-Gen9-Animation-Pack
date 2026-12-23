@@ -59,3 +59,4 @@ Hazy Crazy's Move Animations List
 55 Stomp					(Attack Move, Normal Type)
 56 Splash					(Status Move, Normal Type)
 57 Skitter Smack			(Attack Move, Bug Type)
+58 Lunge					(Attack Move, Bug Type)
