@@ -350,14 +350,12 @@ Power Whip
 Sappy Seed
 Seed Bomb
 Seed Flare
-Sleep Powder
 Solar Beam
 Solar Blade
 Spicy Extract
 Spiky Shield
 Spore
 Strength Sap
-Stun Spore
 Synthesis
 Syrup Bomb
 Trop Kick
@@ -596,7 +594,6 @@ Noxious Torque
 Poison Fang
 Poison Gas
 Poison Jab
-Poison Powder
 Poison Tail
 Purify
 Shell Side Arm
