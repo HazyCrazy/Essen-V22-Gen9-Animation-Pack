@@ -63,7 +63,8 @@ Hazy Crazy's Move Animations List
 59 Silver Wind 				(Attack Move, Bug Type)
 60 Poison Powder			(Status Move, Poison Type)
 61 Sleep Powder				(Status Move, Grass Type)
-62 Stun Spore				(Stauts Move, Grass Type)
+62 Stun Spore				(Status Move, Grass Type)
+63 Ominous Wind				(Attack Move, Ghost Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
