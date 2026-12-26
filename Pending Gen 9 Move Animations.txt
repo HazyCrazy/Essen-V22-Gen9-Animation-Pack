@@ -363,7 +363,6 @@ Worry Seed
 
 Canon Ground Type Moves 
 
-Bone Club
 Bone Rush
 Bonemerang
 Dig
